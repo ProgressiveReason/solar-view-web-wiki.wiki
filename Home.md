@@ -1,3 +1,3 @@
-- Technology Stack
-- Client‐Server Architecture
-- Client‐Side Architecture
+### - Technology Stack
+### - Client‐Server Architecture
+### - Client‐Side Architecture
